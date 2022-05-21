@@ -7,7 +7,7 @@ dashes, the dashes(-) are converted to underscores (\_) for use in cmake.
 
 ## Cmake options
 
-All cmake configurations is centralised in the `cmake/options.cmake` file.
+The common cmake options are centralised in the `cmake/options.cmake` file. For mored etailed configuration see oter files in the `cmake` directory.
 
 This is a list of all available options and their defaults
 
