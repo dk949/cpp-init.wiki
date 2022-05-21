@@ -35,7 +35,7 @@ This is a list of all available options and their defaults
     * Default: `OFF`
   * `ENABLE_INCLUDE_WHAT_YOU_USE`
     * Default: `OFF`
-* Sanitizers (see sanitizers)
+* Sanitizers (see [sanitizers](Sanitizers))
   * `ENABLE_SANITIZERS`
     * Default: `OFF`
   * `SANITIZER_LIST`
