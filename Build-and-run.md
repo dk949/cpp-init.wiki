@@ -34,3 +34,5 @@ cmake -B build
 cmake --build build
 ./build/bin/your_project_name
 ```
+
+See [Configuration options](wiki/Configuration-options) to change executable name.
