@@ -1,4 +1,4 @@
 # Table of Contents
-* [Build and run](Build-and-run.md)
+* [Build and run](wiki/Build-and-run)
 * Configuration options
 * Package management with vcpkg
