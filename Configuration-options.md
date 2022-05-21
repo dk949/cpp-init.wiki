@@ -28,7 +28,7 @@ This is a list of all available options and their defaults
   * `CMAKE_RUNTIME_OUTPUT_DIRECTORY`
     * Description: compiled executable (' '/`.exe`) output directory.
     * Default: `build/bin`
-* Analyzers (see analyzers)
+* Analyzers (see [analyzers](Analyzers))
   * `ENABLE_CPPCHECK`
     * Default: `OFF`
   * `ENABLE_CLANG_TIDY`
