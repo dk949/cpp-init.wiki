@@ -40,7 +40,7 @@ This is a list of all available options and their defaults
     * Default: `OFF`
   * `SANITIZER_LIST`
     * Default: `address,leak,undefined`
-* Documentation (See documentation)
+* Documentation (See [documentation](Documentation))
   * `ENABLE_DOXYGEN`
     * Default: `OFF`
 * Warnings
