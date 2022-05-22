@@ -1,13 +1,15 @@
 Documentation can be generated with [doxygen](https://www.doxygen.nl/).
 
 This requires doxygen and (optionally) [dot](https://graphviz.org/). Dot can
-create visualisations of dependency graphs.
+create visualizations of dependency graphs.
 
 ## Run doxygen
 
 ``` sh
 cmake --build build --target name_of_the_project_docs
 ```
+
+Output will be in `docs/html`
 
 ## Configuration
 
