@@ -13,11 +13,25 @@ This is a list of all available options and their defaults
 
 * Target names
   * `EXE_NAME`
-    * Description: name of the compile executable.
+    * Description: name of the compiled executable.
     * Default: same as project name.
+  * `OBJLIB_NAME`
+    * Description: name of the object "library". This is a cmake mechanism which
+      allows object files to be shared between the main executable and the
+      tests.
+    * Default: `EXE_NAME_objlib`.
+  * `TEST_NAME`  CACHE STRING
+    * Description: name of the test executable.
+    * Default: `EXE_NAME_test`.
   * `DOXYGEN_SUFFIX`
     * Description: name of the target which builds documentation.
     * Default: `EXE_NAME_docs`.
+* Main file
+  * `MAIN`
+    * Description: the file containing the `main` function. This file will not
+      be included in the test executable (because it provides its own `main`) so
+      functions/classes defined in it cannot be tested.
+    * Default: `./src/main.cpp`.
 * Compiled binary location
   * `CMAKE_ARCHIVE_OUTPUT_DIRECTORY`
     * Description: compiled archive (`.a`/`.lib`) output directory.
@@ -28,6 +42,10 @@ This is a list of all available options and their defaults
   * `CMAKE_RUNTIME_OUTPUT_DIRECTORY`
     * Description: compiled executable (' '/`.exe`) output directory.
     * Default: `build/bin`
+* Testing (see [testing](Testing))
+  * `BUILD_TESTING`
+    * Description: should the tests be built
+    * Default: `ON`.
 * Analyzers (see [analyzers](Analyzers))
   * `ENABLE_CPPCHECK`
     * Default: `OFF`
