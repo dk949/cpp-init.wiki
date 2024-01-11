@@ -20,7 +20,7 @@ This is a list of all available options and their defaults
       allows object files to be shared between the main executable and the
       tests.
     * Default: `EXE_NAME_objlib`.
-  * `TEST_NAME`  CACHE STRING
+  * `TEST_NAME`
     * Description: name of the test executable.
     * Default: `EXE_NAME_test`.
   * `DOXYGEN_SUFFIX`
@@ -67,9 +67,11 @@ This is a list of all available options and their defaults
     * Default: `ON`
 * Caching
   * `ENABLE_CACHE`
-    * Description: Use [ccache](https://ccache.dev/) to cache compiled object
-      files
+    * Description: Use [ccache](https://ccache.dev/) to cache compiled object files
     * Default: `OFF`
+  * `CACHE_PROGRAM`
+    * Description: Name of the caching program
+    * Default: `ccache`
 * Language
   * `CMAKE_CXX_STANDARD`
     * Description: Standard of the language to use
