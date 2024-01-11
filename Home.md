@@ -6,3 +6,4 @@
   * [Sanitizers](wiki/Sanitizers)
   * [Documentation](wiki/Documentation)
 * [Package management with vcpkg](wiki/Package-management)
+* [Continuous integration](wiki/Continuous-integration)
