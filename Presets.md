@@ -1,5 +1,13 @@
 CMake presets are a way to simplify the configuration process.
 
+To configure a project with a preset run:
+
+```sh
+cmake --preset [NAME OF PRESET]
+```
+
+All flags that can be passed to regular `cmake` command, such as `-B`, `-S` and `-D`, can be passed to `cmake --preset`
+
 4 presets are provided:
 
 * `default`
@@ -10,3 +18,5 @@ CMake presets are a way to simplify the configuration process.
   * Like `ninja`, but using the `Unix Makefiles` generator.
 * `ci`
   * Provides a convenient way to configure the project for CI
+
+All presets use `build` as the build directory by default.
