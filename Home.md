@@ -1,6 +1,7 @@
 # Table of Contents
 * [Build and run](wiki/Build-and-run)
 * [Configuration options](wiki/Configuration-options)
+  * [Presets](wiki/Presets)
   * [Testing](wiki/Testing)
   * [Analyzers](wiki/Analyzers)
   * [Sanitizers](wiki/Sanitizers)
