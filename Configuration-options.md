@@ -5,6 +5,8 @@ Name, version and description of the project are configured in `vcpkg.json`.
 Due to the limitations of vcpkg, the name can only contain lowercase letters and
 dashes, the dashes(-) are converted to underscores (\_) for use in cmake.
 
+Several [CMake presets](Presets) are provided as well.
+
 ## Cmake options
 
 The common cmake options are centralized in the `cmake/options.cmake` file. For more detailed configuration see other files in the `cmake` directory.
